@@ -81,13 +81,14 @@ RSYNC_OPTS=(
   --exclude=".DS_Store"
   --exclude=".Trash"
   --exclude=".Trash/"
-  --exclude="Library/Caches/"
+  --exclude="/Library/"
   --exclude=".cache/"
   --exclude="Caches/"
   --exclude="*.cache"
   --exclude=".tmp/"
   --exclude="*.tmp"
   --exclude=".ollama/"
+  --exclude=".codex/"
 )
 
 echo "=== Backup started: $(date '+%Y-%m-%d %H:%M:%S') (using ${RSYNC_BIN}) ===" | tee -a "${LOG_FILE}"
