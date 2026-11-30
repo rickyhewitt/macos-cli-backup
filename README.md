@@ -1,5 +1,5 @@
 # macos-cli-backup
-Automated macOS backup script, with notifications.
+automated backups on disk mount for macOS, with notifications.
 
 ## Screenshot
 
