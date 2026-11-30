@@ -1,5 +1,9 @@
 # macos-cli-backup
-Automated macOS CLI backup script that launches in Terminal on drive mount.
+Automated macOS backup script, with notifications.
+
+## Screenshot
+
+![screenshot](screenshot.png)
 
 ## Install
 
