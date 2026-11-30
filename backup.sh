@@ -89,6 +89,7 @@ RSYNC_OPTS=(
   --exclude="*.tmp"
   --exclude=".ollama/"
   --exclude=".codex/"
+  --exclude="/.config/"
 )
 
 echo "=== Backup started: $(date '+%Y-%m-%d %H:%M:%S') (using ${RSYNC_BIN}) ===" | tee -a "${LOG_FILE}"
